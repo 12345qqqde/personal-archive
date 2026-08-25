@@ -54,6 +54,7 @@
 - [机器人项目](03-projects/README.md)
 - [论文与竞赛](04-publications-and-competitions/README.md)
 - [兴趣、阅读与音乐](05-interests/README.md)
+- [生活片段](06-life-fragments/README.md)
 
 ## Contact
 
