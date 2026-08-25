@@ -4,8 +4,8 @@
 
 - **RAAI 2025** · *The TPL-Lambda Gripper: A Tendon-Driven Manipulator for Combined Pinching and Lifting Based on the Scott Linkage* · 第一作者 · [DOI](https://doi.org/10.1109/RAAI67517.2025.11423389)
 - **ICIA 2025** · *A Novel Robot Gripper with Scott Linkage for Scooping and Self-Adaptive Grasp in Environmental Constraints* · 第一作者 · [DOI](https://doi.org/10.1109/ICIA64617.2025.11277636)
-- **ROBIO 2025** · Gamma-E gripper相关工作 · 第一作者 · 出版信息待补充
-- **ICCAS 2025** · Gamma gripper相关工作 · 第一作者 · 出版信息待补充
+- **ROBIO 2025** · Gamma-E gripper相关工作 · 第一作者 · [IEEE Xplore](https://ieeexplore.ieee.org/document/11377469)
+- **ICCAS 2025** · Gamma gripper相关工作 · 第一作者 · [IEEE Xplore](https://ieeexplore.ieee.org/document/11301297)
 
 ## ASME SMRDC 2025
 
