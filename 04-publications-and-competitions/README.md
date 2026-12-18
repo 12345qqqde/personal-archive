@@ -2,6 +2,7 @@
 
 ## Publications
 
+- **ICMEE 2026** · *A Watt-Linkage Gripper with Passive Contact Folding and Envelope-Bounded Endpoints* · 第一作者 · 已录用 · [预印本 PDF](https://github.com/12345qqqde/personal-archive/blob/master/04-publications-and-competitions/ICMEE-2026-Watt-Linkage-Gripper.pdf)
 - **RAAI 2025** · *The TPL-Lambda Gripper: A Tendon-Driven Manipulator for Combined Pinching and Lifting Based on the Scott Linkage* · 第一作者 · [DOI](https://doi.org/10.1109/RAAI67517.2025.11423389)
 - **ICIA 2025** · *A Novel Robot Gripper with Scott Linkage for Scooping and Self-Adaptive Grasp in Environmental Constraints* · 第一作者 · [DOI](https://doi.org/10.1109/ICIA64617.2025.11277636)
 - **ROBIO 2025** · Gamma-E gripper相关工作 · 第一作者 · [IEEE Xplore](https://ieeexplore.ieee.org/document/11377469)
